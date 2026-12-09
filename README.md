@@ -95,3 +95,7 @@ src/
 ---
 
 Designed and built by [Aviad Cohen](https://aviadcohen.design).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
